@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display:flex;
+  .container img{
+    width: 33.33%;
+    height: 300px;
+    object-fit: cover;
+  }
+}
+body {
+  margin: 0;
+}
+.welcome{
+    text-align: center;
+}
+.welcome{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  z-index: -1; /* send it behind everything */
+}
+
+.bg img {
+  width: 33.33%;
+  height: 100%;
+  object-fit: cover;
+}
+body {
+  margin: 0;
+}
+
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  z-index: -1; /* send it behind everything */
+}
+
+.bg  {
+  width: 33.33%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff; /* WHITE BACKGROUND */
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: #22c55e;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.3rem;
+}
+
+header p {
+  opacity: 0.9;
+}
+
+/* NAV */
+nav {
+  background: #edf0be;
+  padding: 12px 0;
+  text-align: center;
+  border-bottom: 1px solid #5388f1;
+}
+
+nav a {
+  color: #0f172a;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+}
+
+/* cool underline effect */
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #22c55e;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* SCROLL TEXT */
+.scroll-container {
+  background: #f1f5f9;
+  padding: 10px;
+}
+
+.scroll-text {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+/* SECTION */
+section {
+  padding: 30px 15px;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  padding: 25px;
+  margin: 15px auto;
+  border-radius: 12px;
+  max-width: 700px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  border-left: 5px solid #22c55e;
+  transition: transform 0.3s;
+}
+
+/* hover lift effect */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* BUTTON */
+button {
+  padding: 12px 24px;
+  background: #22c55e;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* button hover */
+button:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #0f172a;
+  color: white;
+}
+
+/* LOADER */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader-img {
+  width: 80px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}

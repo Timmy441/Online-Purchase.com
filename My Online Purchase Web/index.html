@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> 🚀TM Online Purchase Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 150%;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f172a;
+  color: #f5f6f7;
+  line-height: 1.6;
+
+  background-image:
+    url('image/footer_shape01.png'),
+    url('image/footer_shape03.png');
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  min-height: 100vh;
+}
+
+/* HEADER */
+header {
+  background: #06165e;
+  padding: 30px 10px 20px;
+  text-align: center;
+  border-bottom: 2px solid #1e293b;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #22c55e;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* NAV */
+nav {
+  background: #1e293b;
+  padding: 8px 0;
+  text-align: center;
+}
+
+nav a {
+  color: rgb(255, 255, 255);
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+/* SCROLL TEXT */
+.scroll-container {
+  overflow: hidden;
+  background: #1e293b;
+  padding: 10px 0;
+}
+
+.scroll-text {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #22c55e;
+  animation: scroll 15s linear infinite;
+}
+
+@keyframes scroll {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+
+/* SECTIONS */
+section {
+  padding: 30px 15px;
+}
+
+/* CARD */
+.card {
+  background: #1e293b;
+  padding: 30px;
+  margin: 10px auto;
+  border-radius: 12px;
+  max-width: 700px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 24px;
+  background: #22c55e;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+/* LOADER */
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader-img {
+  width: 100px;
+  animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #04091b;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>🚀 <b>TM ONLINE PURCHASE</b></h1>
+  <p>Buy your Data, Airtime, Tv Subscription, Exam Pin..</p>
+</header>
+
+<div class="scroll-container">
+  <div class="scroll-text">
+    Welcome to TM Online Purchase Website – Buy your Data, Airtime, Tv Subscription, Exam Pin..
+  </div>
+</div>
+
+<nav>
+  <a href="#data-airtime">Data/Airtime</a>
+  <a href="#exam-pin">Exam pin</a>
+  <a href="#tv-sub">Tv Subscription</a>
+  <a href="#bills">Bills</a>
+</nav>
+
+<!-- LOADER -->
+<div id="loader">
+  <img src="image/loader.gif" class="loader-img">
+</div>
+
+<section id="data-airtime">
+  <div class="card">
+    <h2>Data/Airtime</h2>
+    <p>Buy your Data/Airtime here</p>
+    <button onclick="goToSite()">Click Here</button>
+  </div>
+</section>
+
+<section id="exam-pin">
+  <div class="card">
+    <h2>Exam pin</h2>
+    <p>Buy your Exam pin here</p>
+    <button onclick="goToSite()">Click Here</button>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Bills</h2>
+    <p>Pay Bills.</p>
+    <button onclick="goToSite()">Click Here</button>
+  </div>
+</section>
+
+<section id="tv-sub">
+  <div class="card">
+    <h2>TV subscription</h2>
+    <p>Subscribe to your TV here.</p>
+    <button onclick="goToSite()">Click Here</button>
+  </div>
+</section>
+
+<div style="text-align:center; margin:20px 0;">
+  <button onclick="goToSite()">Visit My Website</button>
+</div>
+
+<footer>
+  <img src="image/data2.jpg" height="250" width="300">
+  <img src="image/electric2.jpg" height="250" width="300">
+  <img src="image/tv2.jpg" height="250" width="300">
+  <img src="image/consulting_img.jpg" height="250" width="300">
+  <p>© 2026 TM Online Purchase Website | Built by Babalola Boluwatife 💻</p>
+</footer>
+
+<script>
+function hideLoader() {
+  document.getElementById("loader").style.display = "none";
+}
+window.addEventListener("load", hideLoader);
+
+function goToSite() {
+  const loader = document.getElementById("loader");
+  loader.style.display = "flex";
+
+  setTimeout(function() {
+    window.location.href = "Https://sabuss.com/tedata7";
+  }, 2000);
+}
+</script>
+<style>
+body{
+    background-image: url("overlay.png"), url("image/1639418.png");
+    background-size: cover;
+}
+
+</style>
+</body>
+</html>
